@@ -18,7 +18,7 @@
 
 FROM docker.io/library/traefik:v3@sha256:00c9734983e74ae35a1fc18eaee9e9da13f3dde95c4e45b3b8c3b60e0dbd2d17 AS traefik
 FROM docker.io/library/couchdb:3.4@sha256:d9b6609989f1d47822e84005946cecc2fd49e4be5e4f35da960d4379f6c60de0 AS couchdb
-FROM ghcr.io/tecnativa/docker-socket-proxy:latest@sha256:be1ac64f33bd82043beb504822a17ba6b71668ea1ad7cf51a9a01d27bb7ab047 AS docker-socket-proxy
+FROM ghcr.io/tecnativa/docker-socket-proxy:latest@sha256:2f1c79c16e1fb537eefaa200fb0a849a2c0356b73222f94cde252fa9de8dcfc4 AS docker-socket-proxy
 FROM docker.io/restic/rest-server:latest@sha256:5922067eb6f1ed8a632bc56101677ab4968a3b88a28806423e95ebb5eeecdebb AS rest-server
 # Pinned one release behind (1.74.3) on purpose: the 1.74.4 digest was 5 days
 # old at pin time, inside the 7-day soak. Dependabot refreshes it once aged.
